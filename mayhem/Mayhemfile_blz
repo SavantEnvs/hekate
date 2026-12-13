@@ -1,0 +1,11 @@
+project: savantenvs/hekate
+target: blz
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/blz/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_blz
+    libfuzzer: true
+    timeout: 5

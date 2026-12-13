@@ -1,0 +1,11 @@
+project: savantenvs/hekate
+target: joycon
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/joycon/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_joycon
+    libfuzzer: true
+    timeout: 5

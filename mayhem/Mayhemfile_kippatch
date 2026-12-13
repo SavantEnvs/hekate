@@ -1,0 +1,11 @@
+project: savantenvs/hekate
+target: kippatch
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kippatch/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_kippatch
+    libfuzzer: true
+    timeout: 5
